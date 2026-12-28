@@ -171,4 +171,4 @@ Action: GoogleDocs_GenerateGoogleFilePickerUrl
 Use this prompt to initialize the ReAct agent. It should now follow the ReAct pattern and call the provided Google Docs tools in the sequences described above to complete user requests.
 """
 AGENT_NAME = "GoogleDocs_Agent"
-ENFORCE_HUMAN_CONFIRMATION = ['GoogleDocs_CommentOnDocument', 'GoogleDocs_CreateBlankDocument', 'GoogleDocs_CreateDocumentFromText', 'GoogleDocs_EditDocument', 'GoogleDocs_InsertTextAtEndOfDocument']
+ENFORCE_HUMAN_CONFIRMATION = ['GoogleDocs_CommentOnDocument', 'GoogleDocs_CreateBlankDocument', 'GoogleDocs_CreateDocumentFromText', 'GoogleDocs_EditDocument', 'GoogleDocs_InsertTextAtEndOfDocument', 'GoogleDocs_ReplyToComment', 'GoogleDocs_ResolveComment']
